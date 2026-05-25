@@ -1,71 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Riwayat Pengajuan — SILA</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-</head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
 
-<body>
-
+  <body>
     <!-- HEADER & NAVIGASI -->
     <header class="navbar">
-        <div class="container navbar-inner">
-            <a href="index.html" class="logo">🎓 SILA</a>
-            <input type="checkbox" id="navToggle" class="nav-toggle">
-            <label for="navToggle" class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </label>
-            <nav>
-                <ul class="nav-menu">
-                    <li><a href="index.html">Beranda</a></li>
-                    <li><a href="layanan.html">Ajukan Layanan</a></li>
-                    <li><a href="riwayat.html" class="active">Riwayat</a></li>
-                </ul>
-            </nav>
-        </div>
+      <div class="container navbar-inner">
+        <a href="index.html" class="logo">🎓 SILA</a>
+        <input type="checkbox" id="navToggle" class="nav-toggle" />
+        <label for="navToggle" class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+        <nav>
+          <ul class="nav-menu">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="layanan.html">Ajukan Layanan</a></li>
+            <li><a href="riwayat.html" class="active">Riwayat</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
     <main>
-        <section class="section">
-            <div class="container">
-                <h1>Riwayat Pengajuan</h1>
-                <p class="section-desc">Daftar semua pengajuan layanan akademik yang telah Anda buat.</p>
-                <p><em>Tabel riwayat akan tersedia pada tahap berikutnya.</em></p>
-            </div>
-        </section>
+      <section class="section">
+        <div class="container">
+          <h1>Riwayat Pengajuan</h1>
+          <p class="section-desc">
+            Daftar semua pengajuan layanan akademik yang telah Anda buat.
+          </p>
+          <!-- Table -->
+          <table class="data-table">
+            <caption>
+              Data Pengajuan Layanan Akademik
+            </caption>
+            <thead>
+              <tr>
+                <th>No</th>
+                <th>Nama</th>
+                <th>NIM</th>
+                <th>Layanan</th>
+                <th>Tanggal</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <!-- Body -->
+            <tbody>
+              <!-- Tampil data -->
+              <tr>
+                <td>1</td>
+                <td>Malik Alkatiri</td>
+                <td>221134560</td>
+                <td>SKA</td>
+                <td>1 Mei 2026</td>
+                <td>Diproses</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Budi Santoso</td>
+                <td>22114350</td>
+                <td>TNM</td>
+                <td>5 Mei 2026</td>
+                <td>Selesai</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Paijo Saiful</td>
+                <td>22114350</td>
+                <td>CAK</td>
+                <td>5 Mei 2026</td>
+                <td>Selesai</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Nurdin</td>
+                <td>22114350</td>
+                <td>PDA</td>
+                <td>5 Mei 2026</td>
+                <td>Selesai</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Supratman</td>
+                <td>22114350</td>
+                <td>PDA</td>
+                <td>5 Mei 2026</td>
+                <td>Selesai</td>
+              </tr>
+            </tbody>
+            <tbody>
+              <!-- Data isian akan ditaruh di sini -->
+            </tbody>
+          </table>
+        </div>
+      </section>
     </main>
 
     <!-- FOOTER -->
     <footer class="footer">
-        <div class="container footer-inner">
-            <div>
-                <strong>🎓 SILA</strong>
-                <p>Platform digital untuk pengajuan layanan akademik mahasiswa.</p>
-            </div>
-            <div class="footer-nav">
-                <h4>Navigasi</h4>
-                <ul>
-                    <li><a href="index.html">Beranda</a></li>
-                    <li><a href="layanan.html">Ajukan Layanan</a></li>
-                    <li><a href="riwayat.html">Riwayat</a></li>
-                </ul>
-            </div>
+      <div class="container footer-inner">
+        <div>
+          <strong>🎓 SILA</strong>
+          <p>Platform digital untuk pengajuan layanan akademik mahasiswa.</p>
         </div>
-        <div class="footer-bottom">
-            <div class="container">
-                <p>&copy; 2026 SILA — Dibuat untuk tugas Pemrograman Web</p>
-            </div>
+        <div class="footer-nav">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="layanan.html">Ajukan Layanan</a></li>
+            <li><a href="riwayat.html">Riwayat</a></li>
+          </ul>
         </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <p>&copy; 2026 SILA — Dibuat untuk tugas Pemrograman Web</p>
+        </div>
+      </div>
     </footer>
-
-</body>
-
+  </body>
 </html>
